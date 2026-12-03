@@ -9,14 +9,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍲</text></svg>" />
+  <link rel="icon" href="assets/icon.jpg" />
+  <link rel="apple-touch-icon" href="assets/icon.jpg" />
 </head>
 <body>
   <header class="nav" id="top">
     <div class="container nav-inner">
       <a href="#top" class="logo">
-        <span class="logo-mark">銀</span>
-        <span>Ginza <em>Shabu Shabu</em></span>
+        <img src="assets/logo-wide.jpg" alt="Ginza Japanese Shabu Shabu" width="1020" height="540" />
       </a>
       <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
         <span></span><span></span><span></span>
@@ -52,48 +52,8 @@
             <li><strong>Daily</strong> 11am – 9:30pm</li>
           </ul>
         </div>
-        <div class="hero-art" aria-hidden="true">
-          <svg viewBox="0 0 400 400" class="pot">
-            <defs>
-              <radialGradient id="spicy" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#e2492f" />
-                <stop offset="100%" stop-color="#a3200f" />
-              </radialGradient>
-              <radialGradient id="mild" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#f7ecd6" />
-                <stop offset="100%" stop-color="#e4cfa4" />
-              </radialGradient>
-            </defs>
-            <g class="steam">
-              <path d="M150 90 q-15 -25 0 -50 q15 -25 0 -50" />
-              <path d="M200 80 q-15 -25 0 -50 q15 -25 0 -50" />
-              <path d="M250 90 q-15 -25 0 -50 q15 -25 0 -50" />
-            </g>
-            <circle cx="200" cy="230" r="160" fill="#2b2b2b" />
-            <circle cx="200" cy="230" r="146" fill="#1a1a1a" />
-            <path d="M200 84 A146 146 0 0 0 200 376 Z" fill="url(#spicy)" />
-            <path d="M200 84 A146 146 0 0 1 200 376 Z" fill="url(#mild)" />
-            <rect x="196" y="84" width="8" height="292" fill="#2b2b2b" />
-            <g fill="#ffb199" opacity=".9">
-              <circle cx="120" cy="190" r="6" /><circle cx="150" cy="260" r="5" />
-              <circle cx="110" cy="290" r="4" /><circle cx="160" cy="320" r="6" />
-            </g>
-            <g fill="#3d0a05">
-              <ellipse cx="135" cy="225" rx="10" ry="4" transform="rotate(30 135 225)" />
-              <ellipse cx="170" cy="180" rx="9" ry="3.5" transform="rotate(-20 170 180)" />
-              <ellipse cx="95" cy="250" rx="8" ry="3" transform="rotate(60 95 250)" />
-            </g>
-            <g>
-              <path d="M235 150 q40 -10 70 20 q-30 25 -70 5 z" fill="#e8a3a0" stroke="#c46f6a" stroke-width="2" />
-              <circle cx="300" cy="260" r="13" fill="#fff8ea" stroke="#d9b676" stroke-width="2" />
-              <path d="M240 300 q20 -20 50 0" stroke="#5c8a3a" stroke-width="7" fill="none" stroke-linecap="round" />
-              <rect x="250" y="210" width="22" height="22" rx="3" fill="#fffaf0" stroke="#d9cdb4" stroke-width="2" />
-              <circle cx="320" cy="210" r="7" fill="#e9a23b" />
-              <circle cx="250" cy="340" r="6" fill="#e9a23b" />
-            </g>
-            <rect x="20" y="220" width="30" height="20" rx="6" fill="#2b2b2b" />
-            <rect x="350" y="220" width="30" height="20" rx="6" fill="#2b2b2b" />
-          </svg>
+        <div class="hero-art">
+          <img class="hero-logo" src="assets/logo-wide.jpg" alt="Ginza Japanese Shabu Shabu logo: a white mountain with a red blossom" width="1020" height="540" />
         </div>
       </div>
     </section>
@@ -301,7 +261,7 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span class="logo"><span class="logo-mark">銀</span><span>Ginza <em>Shabu Shabu</em></span></span>
+      <img class="footer-logo" src="assets/logo-wide.jpg" alt="Ginza Japanese Shabu Shabu" width="1020" height="540" loading="lazy" />
       <p>© <span id="year"></span> Ginza Japanese Shabu Shabu · Restaurant &amp; Shop</p>
       <a href="#top">Back to top ↑</a>
     </div>
