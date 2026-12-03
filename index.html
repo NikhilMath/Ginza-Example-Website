@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ginza Japanese Shabu Shabu</title>
+  <meta name="description" content="All-you-can-eat Japanese shabu shabu hot pot and BBQ in South Salt Lake and Logan, Utah. Your own pot, a shared grill, open daily 11am–9:30pm." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍲</text></svg>" />
+</head>
+<body>
+  <header class="nav" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">
+        <span class="logo-mark">銀</span>
+        <span>Ginza <em>Shabu Shabu</em></span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="#what">Hot pot 101</a>
+        <a href="#broths">Broths</a>
+        <a href="#menu">Menu</a>
+        <a href="#locations">Locations</a>
+        <a href="https://www.ginzajapaneseshabushabu.com/online-ordering-1" class="btn btn-small">Order online</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">All-you-can-eat · Hot pot · Japanese BBQ</p>
+          <h1>Your own pot.<br /><span class="accent">A shared grill.</span></h1>
+          <p class="lead">
+            Pick a broth, order fresh sliced meats, seafood and vegetables on the
+            tablet, and cook them yourself, right at your seat. Swish, dip, repeat.
+          </p>
+          <div class="hero-cta">
+            <a href="#locations" class="btn">Find a location</a>
+            <a href="#what" class="btn btn-ghost">New to shabu shabu?</a>
+          </div>
+          <ul class="hero-facts">
+            <li><strong>2 hrs</strong> all you can eat</li>
+            <li><strong>6</strong> house broths</li>
+            <li><strong>Daily</strong> 11am – 9:30pm</li>
+          </ul>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 400 400" class="pot">
+            <defs>
+              <radialGradient id="spicy" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#e2492f" />
+                <stop offset="100%" stop-color="#a3200f" />
+              </radialGradient>
+              <radialGradient id="mild" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#f7ecd6" />
+                <stop offset="100%" stop-color="#e4cfa4" />
+              </radialGradient>
+            </defs>
+            <g class="steam">
+              <path d="M150 90 q-15 -25 0 -50 q15 -25 0 -50" />
+              <path d="M200 80 q-15 -25 0 -50 q15 -25 0 -50" />
+              <path d="M250 90 q-15 -25 0 -50 q15 -25 0 -50" />
+            </g>
+            <circle cx="200" cy="230" r="160" fill="#2b2b2b" />
+            <circle cx="200" cy="230" r="146" fill="#1a1a1a" />
+            <path d="M200 84 A146 146 0 0 0 200 376 Z" fill="url(#spicy)" />
+            <path d="M200 84 A146 146 0 0 1 200 376 Z" fill="url(#mild)" />
+            <rect x="196" y="84" width="8" height="292" fill="#2b2b2b" />
+            <g fill="#ffb199" opacity=".9">
+              <circle cx="120" cy="190" r="6" /><circle cx="150" cy="260" r="5" />
+              <circle cx="110" cy="290" r="4" /><circle cx="160" cy="320" r="6" />
+            </g>
+            <g fill="#3d0a05">
+              <ellipse cx="135" cy="225" rx="10" ry="4" transform="rotate(30 135 225)" />
+              <ellipse cx="170" cy="180" rx="9" ry="3.5" transform="rotate(-20 170 180)" />
+              <ellipse cx="95" cy="250" rx="8" ry="3" transform="rotate(60 95 250)" />
+            </g>
+            <g>
+              <path d="M235 150 q40 -10 70 20 q-30 25 -70 5 z" fill="#e8a3a0" stroke="#c46f6a" stroke-width="2" />
+              <circle cx="300" cy="260" r="13" fill="#fff8ea" stroke="#d9b676" stroke-width="2" />
+              <path d="M240 300 q20 -20 50 0" stroke="#5c8a3a" stroke-width="7" fill="none" stroke-linecap="round" />
+              <rect x="250" y="210" width="22" height="22" rx="3" fill="#fffaf0" stroke="#d9cdb4" stroke-width="2" />
+              <circle cx="320" cy="210" r="7" fill="#e9a23b" />
+              <circle cx="250" cy="340" r="6" fill="#e9a23b" />
+            </g>
+            <rect x="20" y="220" width="30" height="20" rx="6" fill="#2b2b2b" />
+            <rect x="350" y="220" width="30" height="20" rx="6" fill="#2b2b2b" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT IS HOT POT -->
+    <section id="what" class="section section-alt">
+      <div class="container what-grid">
+        <div>
+          <p class="eyebrow">New to shabu shabu?</p>
+          <h2>What is hot pot?</h2>
+          <p>
+            Hot pot is a pot of simmering broth right at your seat. You order raw
+            ingredients like thinly sliced meat, vegetables, tofu and noodles, and
+            cook them yourself in the broth. Thin slices take just seconds. Then
+            you dip each bite in sauce and eat.
+          </p>
+          <p>
+            At Ginza it's all you can eat, and your table also gets a
+            <strong>Japanese BBQ grill</strong> to share.
+          </p>
+        </div>
+        <blockquote class="swish">
+          <span class="swish-jp">しゃぶしゃぶ</span>
+          <span class="swish-en">“swish swish”</span>
+          <p>The Japanese name for hot pot, after the motion of cooking a slice of meat in the broth.</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How your visit works</p>
+          <h2>Four steps to a full table</h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <h3>Your own pot, a shared grill</h3>
+            <p>Everyone gets their own hot pot, and the whole table shares a Japanese BBQ grill in the middle.</p>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <h3>Start with your broth</h3>
+            <p>Your table shares one tablet. In the first round, everyone picks a broth. Tonkotsu is the house favorite.</p>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <h3>Order in rounds</h3>
+            <p>Tap what you want on the tablet: 5 items per person each round, with a new round every 10 minutes.</p>
+          </li>
+          <li>
+            <span class="step-num">4</span>
+            <h3>Cook, eat, repeat</h3>
+            <p>Cook in your pot or on the grill and keep ordering for up to two hours. First time? Your server will show you how.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- BROTHS -->
+    <section id="broths" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Round one</p>
+          <h2>Pick your broth</h2>
+          <p>Everyone at the table chooses their own.</p>
+        </div>
+        <div class="broth-grid">
+          <article class="broth featured">
+            <div class="broth-swatch" style="--c:#efe1c4"></div>
+            <span class="tag">House favorite</span>
+            <h3>Tonkotsu</h3>
+            <p>Traditional Japanese pork-bone broth, simmered 12 hours or more for a rich, salty depth.</p>
+          </article>
+          <article class="broth">
+            <div class="broth-swatch" style="--c:#cfd9b0"></div>
+            <h3>Shabu Shabu</h3>
+            <p>Authentic Japanese style: boiling water with a piece of kombu seaweed for light seasoning.</p>
+          </article>
+          <article class="broth">
+            <div class="broth-swatch" style="--c:#7a4a22"></div>
+            <h3>Sukiyaki</h3>
+            <p>A sweeter alternative to the savory broths, with a gently sweet soy flavor.</p>
+          </article>
+          <article class="broth">
+            <div class="broth-swatch" style="--c:#c99a52"></div>
+            <h3>Miso <span class="heat" title="Available spicy">regular or 🌶</span></h3>
+            <p>Classic Japanese miso broth, made regular or spicy.</p>
+          </article>
+          <article class="broth">
+            <div class="broth-swatch" style="--c:#d8572a"></div>
+            <h3>Spicy Ginza <span class="heat" title="Spicy">🌶</span></h3>
+            <p>Our shabu shabu broth mixed with a spicy cube for gentle heat.</p>
+          </article>
+          <article class="broth">
+            <div class="broth-swatch" style="--c:#b3220f"></div>
+            <h3>Spicy Tokyo <span class="heat" title="Spicy">🌶🌶</span></h3>
+            <p>For heat lovers. Bold, red and warming.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Every round after</p>
+          <h2>Fill the pot (and the grill)</h2>
+          <p>A taste of what's on the tablet. Order as much as you like for up to two hours.</p>
+        </div>
+
+        <div class="tabs" role="tablist">
+          <button class="tab active" role="tab" data-tab="meat" aria-selected="true">Meats</button>
+          <button class="tab" role="tab" data-tab="sea" aria-selected="false">Seafood</button>
+          <button class="tab" role="tab" data-tab="veg" aria-selected="false">Vegetables &amp; Noodles</button>
+          <button class="tab" role="tab" data-tab="sauce" aria-selected="false">Sauces</button>
+        </div>
+
+        <div class="menu-panel active" id="tab-meat">
+          <ul class="chips">
+            <li>Rib Eye</li><li>Sirloin</li><li>Flank</li><li>Brisket</li>
+            <li>Chuck Roll</li><li>Eye of Round</li><li>Beef Ribs</li><li>Lamb</li>
+            <li>Ginza Pork</li><li>Pork Belly <small>BBQ</small></li><li>Chicken</li>
+            <li>Sausage</li><li>Ox Tripe (Omasum)</li>
+          </ul>
+        </div>
+        <div class="menu-panel" id="tab-sea">
+          <ul class="chips">
+            <li>Shrimp</li><li>Scallop</li><li>Fish</li><li>Mussel</li><li>Clam</li>
+            <li>Baby Octopus</li><li>Crab Meat</li><li>Fish Ball</li><li>Fish Tofu</li>
+          </ul>
+        </div>
+        <div class="menu-panel" id="tab-veg">
+          <ul class="chips">
+            <li>Napa</li><li>Cabbage</li><li>Bok Choy</li><li>Broccoli</li><li>Mushroom</li>
+            <li>Corn</li><li>Sweet Potato</li><li>Potato</li><li>Zucchini</li><li>Carrot</li>
+            <li>Bell Pepper</li><li>Onion</li><li>Seaweed</li><li>Tofu</li>
+            <li>Spinach <small>BBQ</small></li><li>Asparagus <small>BBQ</small></li>
+            <li>Lettuce wraps <small>BBQ</small></li><li>Udon</li><li>Rice Noodle</li><li>Rice</li>
+          </ul>
+        </div>
+        <div class="menu-panel" id="tab-sauce">
+          <ul class="chips">
+            <li>Ginza Beef Sauce</li><li>Sesame</li><li>Ponzu</li><li>Sweet Chili</li>
+            <li>Soy (regular or low sodium)</li><li>Chili Paste</li><li>Japanese Chili Powder</li>
+            <li>Garlic</li><li>Green Onion</li><li>Onion</li>
+          </ul>
+        </div>
+        <p class="menu-note">
+          Also on the menu: appetizers, sushi and desserts.
+          <a href="https://www.ginzajapaneseshabushabu.com/menus-1">See the full menu →</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- AT HOME BAND -->
+    <section class="band">
+      <div class="container band-inner">
+        <div>
+          <h2>Shabu shabu at home</h2>
+          <p>Order fresh, raw broths, meats and veggies to go, and grab a hot pot from the Ginza Shop if you need one.</p>
+        </div>
+        <div class="band-cta">
+          <a href="https://www.ginzajapaneseshabushabu.com/online-ordering-1" class="btn btn-light">Order online</a>
+          <a href="https://www.ginzajapaneseshabushabu.com/shop" class="btn btn-outline-light">Ginza Shop</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCATIONS -->
+    <section id="locations" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Come hungry</p>
+          <h2>Two Utah locations</h2>
+          <p>Both open Monday – Sunday, 11:00am – 9:30pm.</p>
+        </div>
+        <div class="loc-grid">
+          <article class="loc">
+            <h3>South Salt Lake</h3>
+            <p class="loc-addr">3540 S State Street<br />South Salt Lake, UT 84115</p>
+            <ul class="loc-meta">
+              <li><span>Hours</span>Mon – Sun, 11:00am – 9:30pm</li>
+              <li><span>Phone</span><a href="tel:+13854747558">(385) 474-7558</a></li>
+            </ul>
+            <a class="btn btn-ghost btn-small" href="https://www.google.com/maps/search/?api=1&query=3540+S+State+Street+South+Salt+Lake+UT+84115" target="_blank" rel="noopener">Get directions</a>
+          </article>
+          <article class="loc">
+            <h3>Logan</h3>
+            <p class="loc-addr">1633 N Main Street<br />Logan, UT 84341</p>
+            <ul class="loc-meta">
+              <li><span>Hours</span>Mon – Sun, 11:00am – 9:30pm</li>
+              <li><span>Phone</span><a href="tel:+13854747558">(385) 474-7558</a></li>
+            </ul>
+            <a class="btn btn-ghost btn-small" href="https://www.google.com/maps/search/?api=1&query=1633+N+Main+Street+Logan+UT+84341" target="_blank" rel="noopener">Get directions</a>
+          </article>
+        </div>
+        <p class="contact-line">Questions? Email <a href="mailto:ginzashabushabu@gmail.com">ginzashabushabu@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="logo"><span class="logo-mark">銀</span><span>Ginza <em>Shabu Shabu</em></span></span>
+      <p>© <span id="year"></span> Ginza Japanese Shabu Shabu · Restaurant &amp; Shop</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
