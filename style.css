@@ -212,6 +212,7 @@ h3 { font-size: 1.2rem; }
   color: var(--gold); margin: 0 0 .75rem;
 }
 .chips + .menu-group { margin-top: 1.75rem; }
+.panel-intro { color: var(--muted); margin: 0 0 1.25rem; }
 .menu-note { color: var(--muted); font-size: .9rem; margin-top: 1.5rem; }
 
 /* WHAT */

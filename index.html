@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=11" />
+  <link rel="stylesheet" href="style.css?v=12" />
   <link rel="icon" href="assets/icon.jpg" />
   <link rel="apple-touch-icon" href="assets/icon.jpg" />
 </head>
@@ -24,7 +24,6 @@
       <nav class="nav-links">
         <a href="#what">Hot pot 101</a>
         <a href="#dine">Ways to dine</a>
-        <a href="#broths">Broths</a>
         <a href="#menu">Menu</a>
         <a href="#locations">Locations</a>
         <a href="https://www.doordash.com/store/ginza-japanese-shabu-shabu-logan-29067110/36307347/" class="btn btn-small" target="_blank" rel="noopener">Order online</a>
@@ -44,7 +43,8 @@
             tablet, and cook them yourself, right at your seat. Swish, dip, repeat.
           </p>
           <div class="hero-cta">
-            <a href="#locations" class="btn">Find a location</a>
+            <a href="#menu" class="btn">See the menu</a>
+            <a href="#locations" class="btn btn-ghost">Find a location</a>
             <a href="#what" class="btn btn-ghost">New to shabu shabu?</a>
           </div>
           <ul class="hero-facts">
@@ -185,67 +185,60 @@
       </div>
     </section>
 
-    <!-- BROTHS -->
-    <section id="broths" class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Round one</p>
-          <h2>Pick your broth</h2>
-          <p>Everyone at the table chooses their own.</p>
-        </div>
-        <div class="broth-grid">
-          <article class="broth featured">
-            <div class="broth-swatch" style="--c:#efe1c4"></div>
-            <span class="tag">House favorite</span>
-            <h3>Tonkotsu</h3>
-            <p>Traditional Japanese pork-bone broth, simmered 12 hours or more for a rich, salty depth.</p>
-          </article>
-          <article class="broth">
-            <div class="broth-swatch" style="--c:#cfd9b0"></div>
-            <h3>Shabu Shabu</h3>
-            <p>Authentic Japanese style: boiling water with a piece of kombu seaweed for light seasoning.</p>
-          </article>
-          <article class="broth">
-            <div class="broth-swatch" style="--c:#7a4a22"></div>
-            <h3>Sukiyaki</h3>
-            <p>A sweeter alternative to the savory broths, with a gently sweet soy flavor.</p>
-          </article>
-          <article class="broth">
-            <div class="broth-swatch" style="--c:#c99a52"></div>
-            <h3>Miso <span class="heat" title="Available spicy">regular or 🌶</span></h3>
-            <p>Classic Japanese miso broth, made regular or spicy.</p>
-          </article>
-          <article class="broth">
-            <div class="broth-swatch" style="--c:#d8572a"></div>
-            <h3>Spicy Ginza <span class="heat" title="Spicy">🌶</span></h3>
-            <p>Our shabu shabu broth mixed with a spicy cube for gentle heat.</p>
-          </article>
-          <article class="broth">
-            <div class="broth-swatch" style="--c:#b3220f"></div>
-            <h3>Spicy Tokyo <span class="heat" title="Spicy">🌶🌶</span></h3>
-            <p>For heat lovers. Bold, red and warming.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <!-- MENU -->
-    <section id="menu" class="section">
+    <section id="menu" class="section section-alt">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">Every round after</p>
-          <h2>Fill the pot (and the grill)</h2>
-          <p>A taste of what's on the tablet. Order as much as you like for up to two hours.</p>
+          <p class="eyebrow">The menu</p>
+          <h2>What's on the tablet</h2>
+          <p>Start with a broth, then order meats, seafood and vegetables for the pot and the grill.</p>
         </div>
 
         <div class="tabs" role="tablist">
-          <button class="tab active" role="tab" data-tab="meat" aria-selected="true">Meats</button>
+          <button class="tab active" role="tab" data-tab="broth" aria-selected="true">Broths</button>
+          <button class="tab" role="tab" data-tab="meat" aria-selected="false">Meats</button>
           <button class="tab" role="tab" data-tab="sea" aria-selected="false">Seafood</button>
           <button class="tab" role="tab" data-tab="veg" aria-selected="false">Vegetables &amp; Noodles</button>
           <button class="tab" role="tab" data-tab="sauce" aria-selected="false">Sauces</button>
         </div>
 
-        <div class="menu-panel active" id="tab-meat">
+        <div class="menu-panel active" id="tab-broth">
+          <p class="panel-intro">Everyone at the table chooses their own broth.</p>
+          <div class="broth-grid">
+            <article class="broth featured">
+              <div class="broth-swatch" style="--c:#efe1c4"></div>
+              <span class="tag">House favorite</span>
+              <h3>Tonkotsu</h3>
+              <p>Traditional Japanese pork-bone broth, simmered 12 hours or more for a rich, salty depth.</p>
+            </article>
+            <article class="broth">
+              <div class="broth-swatch" style="--c:#cfd9b0"></div>
+              <h3>Shabu Shabu</h3>
+              <p>Authentic Japanese style: boiling water with a piece of kombu seaweed for light seasoning.</p>
+            </article>
+            <article class="broth">
+              <div class="broth-swatch" style="--c:#7a4a22"></div>
+              <h3>Sukiyaki</h3>
+              <p>A sweeter alternative to the savory broths, with a gently sweet soy flavor.</p>
+            </article>
+            <article class="broth">
+              <div class="broth-swatch" style="--c:#c99a52"></div>
+              <h3>Miso <span class="heat" title="Available spicy">regular or 🌶</span></h3>
+              <p>Classic Japanese miso broth, made regular or spicy.</p>
+            </article>
+            <article class="broth">
+              <div class="broth-swatch" style="--c:#d8572a"></div>
+              <h3>Spicy Ginza <span class="heat" title="Spicy">🌶</span></h3>
+              <p>Our shabu shabu broth mixed with a spicy cube for gentle heat.</p>
+            </article>
+            <article class="broth">
+              <div class="broth-swatch" style="--c:#b3220f"></div>
+              <h3>Spicy Tokyo <span class="heat" title="Spicy">🌶🌶</span></h3>
+              <p>For heat lovers. Bold, red and warming.</p>
+            </article>
+          </div>
+        </div>
+        <div class="menu-panel" id="tab-meat">
           <h3 class="menu-group">Hot pot</h3>
           <ul class="chips">
             <li>Rib Eye</li><li>Sirloin</li><li>Flank</li><li>Brisket</li>
