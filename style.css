@@ -132,6 +132,17 @@ h3 { font-size: 1.2rem; }
 }
 .plan-grid { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
 .plan-icons { display: block; font-size: 1.6rem; margin-bottom: .75rem; letter-spacing: .1em; }
+.plan-grid { align-items: start; }
+.plan summary { list-style: none; cursor: pointer; }
+.plan summary::-webkit-details-marker { display: none; }
+.plan summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 6px; border-radius: 4px; }
+.plan .plan-price { font-family: var(--serif); font-size: 1.15rem; color: var(--gold); margin: -.25rem 0 .6rem; }
+.plan-toggle { display: inline-flex; align-items: center; gap: .4rem; margin-top: 1rem; font-size: .85rem; font-weight: 600; color: var(--red); }
+.plan-toggle::after { content: "▾"; transition: transform .2s; }
+.plan[open] .plan-toggle::after { transform: rotate(180deg); }
+.plan-steps { margin: 1rem 0 0; padding: 1rem 0 0 1.2rem; border-top: 1px dashed var(--line); color: var(--text); font-size: .92rem; }
+.plan-steps li { margin-bottom: .45rem; }
+.plan[open] .plan-steps { animation: fade .3s ease; }
 .heat { font-size: .8rem; letter-spacing: -.1em; }
 
 /* MENU */

@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=6" />
+  <link rel="stylesheet" href="style.css?v=7" />
   <link rel="icon" href="assets/icon.jpg" />
   <link rel="apple-touch-icon" href="assets/icon.jpg" />
 </head>
@@ -93,22 +93,51 @@
           <p>Pick one for the table when you're seated.</p>
         </div>
         <div class="broth-grid plan-grid">
-          <article class="broth plan">
-            <span class="plan-icons" aria-hidden="true">🍲 🔥</span>
-            <h3>Hot Pot &amp; BBQ</h3>
-            <p>Your own pot plus the shared grill, with all the meats, seafood and vegetables you can order.</p>
-          </article>
-          <article class="broth plan featured">
-            <span class="tag">The works</span>
-            <span class="plan-icons" aria-hidden="true">🍲 🔥 🍣</span>
-            <h3>Hot Pot, BBQ &amp; Sushi</h3>
-            <p>Everything in Hot Pot &amp; BBQ, with sushi on the tablet too.</p>
-          </article>
-          <article class="broth plan">
-            <span class="plan-icons" aria-hidden="true">🍣</span>
-            <h3>Sushi</h3>
-            <p>Just sushi, no pot or grill.</p>
-          </article>
+          <details class="broth plan">
+            <summary>
+              <span class="plan-icons" aria-hidden="true">🍲 🔥</span>
+              <h3>Hot Pot &amp; BBQ</h3>
+              <p class="plan-price">Price coming soon</p>
+              <p>Your own pot plus the shared grill, with all the meats, seafood and vegetables you can order.</p>
+              <span class="plan-toggle">How it works</span>
+            </summary>
+            <ol class="plan-steps">
+              <li>Everyone picks their own broth.</li>
+              <li>Each round, the table orders 5 items per person on the tablet, plus all the sides you want.</li>
+              <li>Cook in your pot or on the shared grill. A new round opens every 10 minutes.</li>
+              <li>Keep ordering for up to two hours.</li>
+            </ol>
+          </details>
+          <details class="broth plan featured">
+            <summary>
+              <span class="tag">The works</span>
+              <span class="plan-icons" aria-hidden="true">🍲 🔥 🍣</span>
+              <h3>Hot Pot, BBQ &amp; Sushi</h3>
+              <p class="plan-price">Price coming soon</p>
+              <p>Everything in Hot Pot &amp; BBQ, with sushi on the tablet too.</p>
+              <span class="plan-toggle">How it works</span>
+            </summary>
+            <ol class="plan-steps">
+              <li>Everyone picks their own broth.</li>
+              <li>Each round, the table orders 5 items per person on the tablet, plus all the sides you want. Sushi is on the same tablet.</li>
+              <li>Cook in your pot or on the shared grill. A new round opens every 10 minutes.</li>
+              <li>Keep ordering for up to two hours.</li>
+            </ol>
+          </details>
+          <details class="broth plan">
+            <summary>
+              <span class="plan-icons" aria-hidden="true">🍣</span>
+              <h3>Sushi</h3>
+              <p class="plan-price">Price coming soon</p>
+              <p>Just sushi, no pot or grill.</p>
+              <span class="plan-toggle">How it works</span>
+            </summary>
+            <ol class="plan-steps">
+              <li>Tell your server you're having sushi only.</li>
+              <li>Order your sushi on the table's tablet.</li>
+              <li>No pot or grill is set up, so there's no broth to choose.</li>
+            </ol>
+          </details>
         </div>
       </div>
     </section>
