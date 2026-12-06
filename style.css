@@ -130,6 +130,8 @@ h3 { font-size: 1.2rem; }
   background: radial-gradient(circle at 35% 35%, rgba(255,255,255,.45), transparent 50%), var(--c);
   box-shadow: inset 0 0 0 5px #333;
 }
+.plan-grid { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.plan-icons { display: block; font-size: 1.6rem; margin-bottom: .75rem; letter-spacing: .1em; }
 .heat { font-size: .8rem; letter-spacing: -.1em; }
 
 /* MENU */
