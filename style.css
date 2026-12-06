@@ -137,6 +137,8 @@ h3 { font-size: 1.2rem; }
 .plan summary::-webkit-details-marker { display: none; }
 .plan summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 6px; border-radius: 4px; }
 .plan .plan-price { font-family: var(--serif); font-size: 1.15rem; color: var(--gold); margin: -.25rem 0 .6rem; }
+.plan .plan-price small { font-family: var(--sans, inherit); font-size: .8rem; color: var(--muted); }
+.plan-member { display: block; font-family: var(--sans, inherit); font-size: .85rem; font-weight: 600; color: var(--text); margin-top: .15rem; }
 .plan-toggle { display: inline-flex; align-items: center; gap: .4rem; margin-top: 1rem; font-size: .85rem; font-weight: 600; color: var(--red); }
 .plan-toggle::after { content: "▾"; transition: transform .2s; }
 .plan[open] .plan-toggle::after { transform: rotate(180deg); }
