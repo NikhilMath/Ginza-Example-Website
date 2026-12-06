@@ -218,6 +218,22 @@ h3 { font-size: 1.2rem; }
 .what-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 3rem; align-items: center; }
 .what-grid p { color: var(--muted); font-size: 1.05rem; }
 .what-grid strong { color: var(--text); }
+.what-side { display: grid; gap: 1.25rem; }
+.table-art {
+  margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 1.25rem 1.25rem 1rem; text-align: center;
+}
+.table-art svg { display: block; width: 100%; height: auto; max-width: 420px; margin: 0 auto; }
+.table-art figcaption { margin-top: .6rem; font-family: var(--serif); color: var(--muted); font-size: .95rem; }
+.ta-body { fill: #2b2724; stroke: var(--muted); stroke-width: 2; }
+.ta-head { fill: #3d3732; stroke: var(--text); stroke-width: 2; }
+.ta-table { fill: #161616; stroke: var(--line); stroke-width: 2; }
+.ta-grill { fill: #1f1f1f; stroke: var(--muted); stroke-width: 2.5; }
+.ta-grates line { stroke: #6b625a; stroke-width: 2; stroke-linecap: round; }
+.ta-meat { fill: #e8a0a0; stroke: #c8102e; stroke-width: 1.2; }
+.ta-pot { fill: #0e0e0e; stroke: var(--gold); stroke-width: 2.5; }
+.ta-swirl { fill: none; stroke: rgba(0, 0, 0, .35); stroke-width: 1.6; stroke-linecap: round; }
+.ta-sticks { fill: none; stroke: var(--gold); stroke-width: 2; stroke-linecap: round; opacity: .8; }
 .swish {
   margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 2rem; text-align: center;
