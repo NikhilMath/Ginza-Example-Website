@@ -84,7 +84,6 @@ h3 { font-size: 1.2rem; }
 /* LOGO IMAGES (black JPEG background blends into the page) */
 .logo img { height: 52px; width: auto; mix-blend-mode: lighten; }
 .footer-logo { height: 56px; width: auto; mix-blend-mode: lighten; }
-.hero-logo { width: 100%; max-width: 560px; height: auto; margin-inline: auto; mix-blend-mode: lighten; }
 
 /* HERO */
 .hero { padding: clamp(3rem, 8vw, 6rem) 0; overflow: hidden; }
@@ -219,11 +218,12 @@ h3 { font-size: 1.2rem; }
 .what-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 3rem; align-items: center; }
 .what-grid p { color: var(--muted); font-size: 1.05rem; }
 .what-grid strong { color: var(--text); }
-.what-side { display: grid; gap: 1.25rem; }
 .table-art {
   margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 1.25rem 1.25rem 1rem; text-align: center;
 }
+.hero-art .table-art { background: none; border: 0; padding: 0; }
+.hero-art .table-art svg { max-width: 520px; }
 .table-art svg { display: block; width: 100%; height: auto; max-width: 420px; margin: 0 auto; }
 .table-art figcaption { margin-top: .6rem; font-family: var(--serif); color: var(--muted); font-size: .95rem; }
 .ta-body { fill: #2b2724; stroke: var(--muted); stroke-width: 2; }
