@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=8" />
+  <link rel="stylesheet" href="style.css?v=9" />
   <link rel="icon" href="assets/icon.jpg" />
   <link rel="apple-touch-icon" href="assets/icon.jpg" />
 </head>
@@ -90,95 +90,84 @@
         <div class="section-head">
           <p class="eyebrow">Before you sit down</p>
           <h2>Three ways to dine</h2>
-          <p>Pick one for the table when you're seated.</p>
+          <p>Pick one for the table when you're seated. Everyone orders from one shared tablet, and if it's your first time, your server will show you how.</p>
         </div>
         <div class="broth-grid plan-grid">
-          <details class="broth plan">
-            <summary>
-              <span class="plan-icons" aria-hidden="true">🍲 🔥</span>
-              <h3>Hot Pot &amp; BBQ</h3>
-              <p class="plan-price">$35 <small>per person</small><span class="plan-member">$33 for members</span></p>
-              <p>Your own pot plus the shared grill, with all the meats, seafood and vegetables you can order.</p>
-              <span class="plan-toggle">How it works</span>
-            </summary>
-            <ol class="plan-steps">
-              <li>Everyone picks their own broth.</li>
-              <li>Each round, the table orders 5 items per person on the tablet, plus all the sides you want.</li>
-              <li>Cook in your pot or on the shared grill. A new round opens every 10 minutes.</li>
-              <li>Keep ordering for up to two hours.</li>
-              <li>Appetizers and drinks are on the tablet too.</li>
-            </ol>
-          </details>
-          <details class="broth plan featured">
-            <summary>
-              <span class="tag">The works</span>
-              <span class="plan-icons" aria-hidden="true">🍲 🔥 🍣</span>
-              <h3>Hot Pot, BBQ &amp; Sushi</h3>
-              <p class="plan-price">$40 <small>per person</small><span class="plan-member">$38 for members</span></p>
-              <p>Everything in Hot Pot &amp; BBQ, with sushi and sushi rolls on the tablet too.</p>
-              <span class="plan-toggle">How it works</span>
-            </summary>
-            <ol class="plan-steps">
-              <li>Everyone picks their own broth.</li>
-              <li>Each round, the table orders 5 items per person on the tablet, plus all the sides you want. Sushi and sushi rolls are on the same tablet.</li>
-              <li>Cook in your pot or on the shared grill. A new round opens every 10 minutes.</li>
-              <li>Keep ordering for up to two hours.</li>
-              <li>Appetizers and drinks are on the tablet too.</li>
-            </ol>
-          </details>
-          <details class="broth plan">
-            <summary>
-              <span class="plan-icons" aria-hidden="true">🍣</span>
-              <h3>Sushi</h3>
-              <p class="plan-price">$35 <small>per person</small><span class="plan-member">$33 for members</span></p>
-              <p>Sushi and sushi rolls, no pot or grill.</p>
-              <span class="plan-toggle">How it works</span>
-            </summary>
-            <ol class="plan-steps">
-              <li>Tell your server you're having sushi only.</li>
-              <li>Order sushi and sushi rolls on the table's tablet.</li>
-              <li>No pot or grill is set up, so there's no broth to choose.</li>
-              <li>Appetizers and drinks are on the tablet too.</li>
-            </ol>
-          </details>
+          <article class="broth plan">
+            <span class="plan-icons" aria-hidden="true">🍲 🔥</span>
+            <h3>Hot Pot &amp; BBQ</h3>
+            <p class="plan-price">$35 <small>per person</small><span class="plan-member">$33 for members</span></p>
+            <p>Your own pot plus the shared grill, with all the meats, seafood and vegetables you can order.</p>
+            <button type="button" class="plan-open" data-dialog="plan-hotpot-bbq">How it works</button>
+          </article>
+          <article class="broth plan featured">
+            <span class="tag">The works</span>
+            <span class="plan-icons" aria-hidden="true">🍲 🔥 🍣</span>
+            <h3>Hot Pot, BBQ &amp; Sushi</h3>
+            <p class="plan-price">$40 <small>per person</small><span class="plan-member">$38 for members</span></p>
+            <p>Everything in Hot Pot &amp; BBQ, with sushi and sushi rolls on the tablet too.</p>
+            <button type="button" class="plan-open" data-dialog="plan-works">How it works</button>
+          </article>
+          <article class="broth plan">
+            <span class="plan-icons" aria-hidden="true">🍣</span>
+            <h3>Sushi</h3>
+            <p class="plan-price">$35 <small>per person</small><span class="plan-member">$33 for members</span></p>
+            <p>Sushi and sushi rolls, no pot or grill.</p>
+            <button type="button" class="plan-open" data-dialog="plan-sushi">How it works</button>
+          </article>
         </div>
-      </div>
-    </section>
-
-    <!-- HOW IT WORKS -->
-    <section id="how" class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">How your visit works</p>
-          <h2>Four steps to a full table</h2>
-        </div>
-        <ol class="steps">
-          <li>
-            <span class="step-num">1</span>
-            <h3>Your own pot, a shared grill</h3>
-            <p>Everyone gets their own hot pot, and the whole table shares a Japanese BBQ grill in the middle.</p>
-          </li>
-          <li>
-            <span class="step-num">2</span>
-            <h3>Choose for the table</h3>
-            <p>Your table shares one tablet and picks 5 items for every person at the table, so a table of 4 picks 20. Everyone chooses their own broth, plus all the sides they want.</p>
-          </li>
-          <li>
-            <span class="step-num">3</span>
-            <h3>Order in rounds</h3>
-            <p>Tap what you want on the tablet: 5 items per person each round, with a new round every 10 minutes.</p>
-          </li>
-          <li>
-            <span class="step-num">4</span>
-            <h3>Cook, eat, repeat</h3>
-            <p>Cook in your pot or on the grill and keep ordering for up to two hours. First time? Your server will show you how.</p>
-          </li>
-        </ol>
+    <dialog class="plan-dialog" id="plan-hotpot-bbq" aria-labelledby="plan-hotpot-bbq-title">
+      <button type="button" class="dialog-close" aria-label="Close">×</button>
+      <header class="dialog-head">
+        <span class="plan-icons" aria-hidden="true">🍲 🔥</span>
+        <p class="eyebrow">How it works</p>
+        <h3 id="plan-hotpot-bbq-title">Hot Pot &amp; BBQ</h3>
+        <p class="plan-price">$35 <small>per person</small><span class="plan-member">$33 for members</span></p>
+      </header>
+      <ol class="timeline">
+            <li><h4>Pick your broth</h4><p>Everyone chooses their own.</p></li>
+            <li><h4>Order for the table</h4><p>5 items per person each round on the tablet, plus all the sides you want.</p></li>
+            <li><h4>Cook and eat</h4><p>In your own pot or on the shared grill. A new round opens every 10 minutes.</p></li>
+            <li><h4>Keep going</h4><p>Order for up to two hours.</p></li>
+      </ol>
+      <p class="dialog-note">Appetizers and drinks are on the tablet too.</p>
+    </dialog>
+    <dialog class="plan-dialog" id="plan-works" aria-labelledby="plan-works-title">
+      <button type="button" class="dialog-close" aria-label="Close">×</button>
+      <header class="dialog-head">
+        <span class="plan-icons" aria-hidden="true">🍲 🔥 🍣</span>
+        <p class="eyebrow">How it works</p>
+        <h3 id="plan-works-title">Hot Pot, BBQ &amp; Sushi</h3>
+        <p class="plan-price">$40 <small>per person</small><span class="plan-member">$38 for members</span></p>
+      </header>
+      <ol class="timeline">
+            <li><h4>Pick your broth</h4><p>Everyone chooses their own.</p></li>
+            <li><h4>Order for the table</h4><p>5 items per person each round on the tablet, plus all the sides you want. Sushi and sushi rolls are on the same tablet.</p></li>
+            <li><h4>Cook and eat</h4><p>In your own pot or on the shared grill. A new round opens every 10 minutes.</p></li>
+            <li><h4>Keep going</h4><p>Order for up to two hours.</p></li>
+      </ol>
+      <p class="dialog-note">Appetizers and drinks are on the tablet too.</p>
+    </dialog>
+    <dialog class="plan-dialog" id="plan-sushi" aria-labelledby="plan-sushi-title">
+      <button type="button" class="dialog-close" aria-label="Close">×</button>
+      <header class="dialog-head">
+        <span class="plan-icons" aria-hidden="true">🍣</span>
+        <p class="eyebrow">How it works</p>
+        <h3 id="plan-sushi-title">Sushi</h3>
+        <p class="plan-price">$35 <small>per person</small><span class="plan-member">$33 for members</span></p>
+      </header>
+      <ol class="timeline">
+            <li><h4>Tell your server</h4><p>Let them know you're having sushi only.</p></li>
+            <li><h4>Order on the tablet</h4><p>Choose your sushi and sushi rolls.</p></li>
+            <li><h4>No pot or grill</h4><p>There's no broth to choose, just sushi.</p></li>
+      </ol>
+      <p class="dialog-note">Appetizers and drinks are on the tablet too.</p>
+    </dialog>
       </div>
     </section>
 
     <!-- BROTHS -->
-    <section id="broths" class="section">
+    <section id="broths" class="section section-alt">
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">Round one</p>
@@ -222,7 +211,7 @@
     </section>
 
     <!-- MENU -->
-    <section id="menu" class="section section-alt">
+    <section id="menu" class="section">
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">Every round after</p>
@@ -303,14 +292,14 @@
         <div class="section-head">
           <p class="eyebrow">Come hungry</p>
           <h2>Two Utah locations</h2>
-          <p>Both open Monday – Sunday, 11:00am – 9:30pm.</p>
+          <p>Both open daily, 11:00am – 9:30pm.</p>
         </div>
         <div class="loc-grid">
           <article class="loc">
             <h3>South Salt Lake</h3>
             <p class="loc-addr">3540 S State Street<br />South Salt Lake, UT 84115</p>
             <ul class="loc-meta">
-              <li><span>Hours</span>Mon – Sun, 11:00am – 9:30pm</li>
+              <li><span>Hours</span>Daily: 11:00am – 9:30pm</li>
               <li><span>Phone</span><a href="tel:+13854747558">(385) 474-7558</a></li>
             </ul>
             <a class="btn btn-ghost btn-small" href="https://www.google.com/maps/search/?api=1&query=3540+S+State+Street+South+Salt+Lake+UT+84115" target="_blank" rel="noopener">Get directions</a>
@@ -319,7 +308,7 @@
             <h3>Logan</h3>
             <p class="loc-addr">1633 N Main Street<br />Logan, UT 84341</p>
             <ul class="loc-meta">
-              <li><span>Hours</span>Mon – Sun, 11:00am – 9:30pm</li>
+              <li><span>Hours</span>Daily: 11:00am – 9:30pm</li>
               <li><span>Phone</span><a href="tel:+13854747558">(385) 474-7558</a></li>
             </ul>
             <a class="btn btn-ghost btn-small" href="https://www.google.com/maps/search/?api=1&query=1633+N+Main+Street+Logan+UT+84341" target="_blank" rel="noopener">Get directions</a>
@@ -338,6 +327,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=3"></script>
+  <script src="script.js?v=4"></script>
 </body>
 </html>

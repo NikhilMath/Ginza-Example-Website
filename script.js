@@ -29,4 +29,14 @@ document.querySelectorAll(".tab").forEach((tab) => {
   });
 });
 
+// Dining option pop-ups
+document.querySelectorAll("[data-dialog]").forEach((btn) => {
+  const dialog = document.getElementById(btn.dataset.dialog);
+  btn.addEventListener("click", () => dialog.showModal());
+});
+document.querySelectorAll(".plan-dialog").forEach((dialog) => {
+  dialog.querySelector(".dialog-close").addEventListener("click", () => dialog.close());
+  dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
+});
+
 document.getElementById("year").textContent = new Date().getFullYear();
