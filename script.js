@@ -26,8 +26,22 @@ document.querySelectorAll(".tab").forEach((tab) => {
     document.querySelectorAll(".menu-panel").forEach((p) => {
       p.classList.toggle("active", p.id === "tab-" + tab.dataset.tab);
     });
+    tab.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
   });
 });
+
+// Fade the tab bar's edges when it scrolls sideways
+const tabBar = document.querySelector(".tabs");
+if (tabBar) {
+  const updateFade = () => {
+    const max = tabBar.scrollWidth - tabBar.clientWidth;
+    tabBar.classList.toggle("fade-start", tabBar.scrollLeft > 4);
+    tabBar.classList.toggle("fade-end", tabBar.scrollLeft < max - 4);
+  };
+  tabBar.addEventListener("scroll", updateFade, { passive: true });
+  window.addEventListener("resize", updateFade);
+  updateFade();
+}
 
 // Dining option pop-ups
 document.querySelectorAll("[data-dialog]").forEach((btn) => {
