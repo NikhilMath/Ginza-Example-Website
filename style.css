@@ -320,6 +320,12 @@ h3 { font-size: 1.2rem; }
 .loc-meta span { color: var(--muted); font-size: .9rem; }
 .contact-line { margin-top: 1.5rem; color: var(--muted); }
 
+/* MEMBERSHIP */
+.perk-grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.perk { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.75rem 2rem; border-top: 5px solid var(--gold); }
+.perk strong { display: block; font-family: var(--serif); font-size: 2rem; line-height: 1.15; color: var(--gold); margin-bottom: .3rem; }
+.perk span { font-size: 1.05rem; }
+
 /* FOOTER */
 .footer { padding: 2rem 0; border-top: 1px solid var(--line); font-size: .9rem; color: var(--muted); }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
@@ -328,7 +334,7 @@ h3 { font-size: 1.2rem; }
 
 /* RESPONSIVE */
 @media (max-width: 900px) {
-  .hero-inner, .loc-grid { grid-template-columns: 1fr; }
+  .hero-inner, .loc-grid, .perk-grid { grid-template-columns: 1fr; }
   .hero-art { order: -1; max-width: 320px; margin-inline: auto; }
 }
 @media (max-width: 720px) {
