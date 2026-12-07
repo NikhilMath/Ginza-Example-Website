@@ -191,6 +191,7 @@ h3 { font-size: 1.2rem; }
   background: var(--surface-2); border: 1px dashed var(--line); color: var(--muted); font-size: .88rem;
 }
 .heat { font-size: .8rem; letter-spacing: -.1em; }
+.broth-note { font-family: var(--sans, inherit); font-size: .8rem; font-weight: 400; opacity: .7; }
 
 /* MENU */
 .tabs { display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: 1.75rem; }
