@@ -265,6 +265,7 @@ h3 { font-size: 1.2rem; }
 /* DRINKS & APPETIZERS: printed-menu style lists */
 .drink-menu { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; align-items: start; }
 .drink-card-wide { grid-column: 1 / -1; }
+.drink-menu.halves { grid-template-columns: 1fr 1fr; }
 .drink-card {
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 1.5rem 1.6rem;
@@ -290,7 +291,7 @@ h3 { font-size: 1.2rem; }
   .drink-list.multi-col li:nth-child(3) { border-top: 1px solid var(--line); }
 }
 @media (max-width: 760px) {
-  .drink-menu { grid-template-columns: 1fr; }
+  .drink-menu, .drink-menu.halves { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
   .drink-list.multi-col { grid-template-columns: 1fr; }
