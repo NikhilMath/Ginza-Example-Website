@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=19" />
+  <link rel="stylesheet" href="style.css?v=21" />
   <link rel="icon" href="assets/icon.jpg" />
   <link rel="apple-touch-icon" href="assets/icon.jpg" />
 </head>
@@ -193,7 +193,7 @@
           <div class="drink-menu">
             <section class="drink-card drink-card-wide">
               <h3 class="menu-group">Soft drinks</h3>
-              <ul class="drink-list two-col">
+              <ul class="drink-list multi-col">
                 <li>Coke</li><li>Diet Coke</li><li>Coke Zero</li><li>Dr Pepper</li>
                 <li>Diet Dr Pepper</li><li>Sprite</li><li>Fanta <span>Orange</span></li><li>Root Beer</li>
                 <li>Mountain Berry Blast</li><li>Pink Lemonade</li>
@@ -211,14 +211,23 @@
                 <li>Asahi</li><li>Sapporo</li><li>Kirin</li><li>Corona</li><li>Bud Light</li>
               </ul>
             </section>
+            <section class="drink-card">
+              <h3 class="menu-group">Wine</h3>
+              <ul class="drink-list">
+                <li>Chardonnay</li><li>White Zinfandel</li><li>Merlot</li><li>Delicious Red</li><li>Plum</li>
+              </ul>
+            </section>
           </div>
         </div>
         <div class="menu-panel" id="tab-app">
-          <ul class="chips">
-            <li>Edamame</li><li>Miso Soup</li><li>Japanese Kimchi</li><li>Seaweed Salad</li>
-            <li>Squid Salad</li><li>Ginza Bun</li><li>Tempura Veggies</li><li>Tempura Shrimp</li>
-            <li>Pot Sticker</li><li>Crab Meat Salad</li><li>Takoyaki (grilled octopus ball)</li>
-          </ul>
+          <section class="drink-card">
+            <h3 class="menu-group">Appetizers</h3>
+            <ul class="drink-list multi-col">
+              <li>Edamame</li><li>Miso Soup</li><li>Japanese Kimchi</li><li>Seaweed Salad</li>
+              <li>Squid Salad</li><li>Ginza Bun</li><li>Tempura Veggies</li><li>Tempura Shrimp</li>
+              <li>Pot Sticker</li><li>Crab Meat Salad</li><li>Takoyaki <span>Grilled octopus ball</span></li>
+            </ul>
+          </section>
         </div>
         <div class="menu-panel" id="tab-broth">
           <p class="panel-intro">Everyone at the table chooses their own broth.</p>
