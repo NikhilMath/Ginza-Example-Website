@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=29" />
+  <link rel="stylesheet" href="style.css?v=30" />
   <link rel="icon" href="assets/icon.jpg" />
   <link rel="apple-touch-icon" href="assets/icon.jpg" />
 </head>
@@ -96,7 +96,11 @@
           <article class="broth plan">
             <span class="plan-icons" aria-hidden="true">🍲 🔥</span>
             <h3>Hot Pot &amp; BBQ</h3>
-            <p class="plan-price">$35 <small>per person</small><span class="plan-member">$33 for members</span></p>
+            <dl class="plan-price">
+              <div><dt>Lunch</dt><dd>$22.99</dd></div>
+              <div><dt>Dinner</dt><dd>$30.99</dd></div>
+            </dl>
+            <p class="plan-member">Members: $28.99 for dinner</p>
             <p>Your own pot plus the shared grill, with all the meats, seafood and vegetables you can order.</p>
             <button type="button" class="plan-open" data-dialog="plan-hotpot-bbq">How it works</button>
           </article>
@@ -104,14 +108,22 @@
             <span class="tag">The works</span>
             <span class="plan-icons" aria-hidden="true">🍲 🔥 🍣</span>
             <h3>Hot Pot, BBQ &amp; Sushi</h3>
-            <p class="plan-price">$40 <small>per person</small><span class="plan-member">$38 for members</span></p>
+            <dl class="plan-price">
+              <div><dt>Lunch</dt><dd>$28.99</dd></div>
+              <div><dt>Dinner</dt><dd>$35.99</dd></div>
+            </dl>
+            <p class="plan-member">Members: $33.99 for dinner</p>
             <p>Everything in Hot Pot &amp; BBQ, with sushi and sushi rolls on the tablet too.</p>
             <button type="button" class="plan-open" data-dialog="plan-works">How it works</button>
           </article>
           <article class="broth plan">
             <span class="plan-icons" aria-hidden="true">🍣</span>
             <h3>Sushi</h3>
-            <p class="plan-price">$35 <small>per person</small><span class="plan-member">$33 for members</span></p>
+            <dl class="plan-price">
+              <div><dt>Lunch</dt><dd>$26.99</dd></div>
+              <div><dt>Dinner</dt><dd>$30.99</dd></div>
+            </dl>
+            <p class="plan-member">Members: $28.99 for dinner</p>
             <p>Sushi and sushi rolls, no pot or grill.</p>
             <button type="button" class="plan-open" data-dialog="plan-sushi">How it works</button>
           </article>
@@ -122,7 +134,11 @@
         <span class="plan-icons" aria-hidden="true">🍲 🔥</span>
         <p class="eyebrow">How it works</p>
         <h3 id="plan-hotpot-bbq-title">Hot Pot &amp; BBQ</h3>
-        <p class="plan-price">$35 <small>per person</small><span class="plan-member">$33 for members</span></p>
+        <dl class="plan-price">
+          <div><dt>Lunch</dt><dd>$22.99</dd></div>
+          <div><dt>Dinner</dt><dd>$30.99</dd></div>
+        </dl>
+        <p class="plan-member">Members: $28.99 for dinner</p>
       </header>
       <ol class="timeline">
             <li><h4>Pick your broth</h4><p>Everyone chooses their own.</p></li>
@@ -137,7 +153,11 @@
         <span class="plan-icons" aria-hidden="true">🍲 🔥 🍣</span>
         <p class="eyebrow">How it works</p>
         <h3 id="plan-works-title">Hot Pot, BBQ &amp; Sushi</h3>
-        <p class="plan-price">$40 <small>per person</small><span class="plan-member">$38 for members</span></p>
+        <dl class="plan-price">
+          <div><dt>Lunch</dt><dd>$28.99</dd></div>
+          <div><dt>Dinner</dt><dd>$35.99</dd></div>
+        </dl>
+        <p class="plan-member">Members: $33.99 for dinner</p>
       </header>
       <ol class="timeline">
             <li><h4>Pick your broth</h4><p>Everyone chooses their own.</p></li>
@@ -153,7 +173,11 @@
         <span class="plan-icons" aria-hidden="true">🍣</span>
         <p class="eyebrow">How it works</p>
         <h3 id="plan-sushi-title">Sushi</h3>
-        <p class="plan-price">$35 <small>per person</small><span class="plan-member">$33 for members</span></p>
+        <dl class="plan-price">
+          <div><dt>Lunch</dt><dd>$26.99</dd></div>
+          <div><dt>Dinner</dt><dd>$30.99</dd></div>
+        </dl>
+        <p class="plan-member">Members: $28.99 for dinner</p>
       </header>
       <ol class="timeline">
             <li><h4>Tell your server</h4><p>Let them know you're having sushi only.</p></li>
