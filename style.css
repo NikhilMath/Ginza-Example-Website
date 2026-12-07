@@ -90,6 +90,8 @@ h3 { font-size: 1.2rem; }
 .hero-inner { display: grid; grid-template-columns: 1.1fr 1fr; gap: 3rem; align-items: center; }
 .hero h1 { font-size: clamp(2.5rem, 6vw, 4.2rem); }
 .accent { color: var(--red-bright); }
+.hero-sub { display: block; font-size: .48em; margin-top: .35em; }
+.hero-sub span { white-space: nowrap; }
 .lead { font-size: 1.15rem; color: var(--muted); max-width: 34ch; }
 .hero-cta { display: flex; gap: .8rem; flex-wrap: wrap; margin: 1.8rem 0 2.2rem; }
 .hero-facts { list-style: none; padding: 0; margin: 0; display: flex; gap: 2rem; flex-wrap: wrap; color: var(--muted); font-size: .92rem; }
