@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=17" />
+  <link rel="stylesheet" href="style.css?v=19" />
   <link rel="icon" href="assets/icon.jpg" />
   <link rel="apple-touch-icon" href="assets/icon.jpg" />
 </head>
@@ -190,20 +190,28 @@
         </div>
 
         <div class="menu-panel active" id="tab-drinks">
-          <h3 class="menu-group">Soft drinks</h3>
-          <ul class="chips">
-            <li>Coke</li><li>Diet Coke</li><li>Coke Zero</li><li>Dr Pepper</li>
-            <li>Diet Dr Pepper</li><li>Sprite</li><li>Fanta (Orange)</li><li>Root Beer</li>
-            <li>Mountain Berry Blast</li><li>Pink Lemonade</li>
-          </ul>
-          <h3 class="menu-group">Sake</h3>
-          <ul class="chips">
-            <li>Hot Sake</li><li>Pearl (cold)</li><li>Silver (cold)</li>
-          </ul>
-          <h3 class="menu-group">Beer</h3>
-          <ul class="chips">
-            <li>Asahi</li><li>Sapporo</li><li>Kirin</li><li>Corona</li><li>Bud Light</li>
-          </ul>
+          <div class="drink-menu">
+            <section class="drink-card drink-card-wide">
+              <h3 class="menu-group">Soft drinks</h3>
+              <ul class="drink-list two-col">
+                <li>Coke</li><li>Diet Coke</li><li>Coke Zero</li><li>Dr Pepper</li>
+                <li>Diet Dr Pepper</li><li>Sprite</li><li>Fanta <span>Orange</span></li><li>Root Beer</li>
+                <li>Mountain Berry Blast</li><li>Pink Lemonade</li>
+              </ul>
+            </section>
+            <section class="drink-card">
+              <h3 class="menu-group">Sake</h3>
+              <ul class="drink-list">
+                <li>Hot Sake</li><li>Pearl <span>Cold</span></li><li>Silver <span>Cold</span></li>
+              </ul>
+            </section>
+            <section class="drink-card">
+              <h3 class="menu-group">Beer</h3>
+              <ul class="drink-list">
+                <li>Asahi</li><li>Sapporo</li><li>Kirin</li><li>Corona</li><li>Bud Light</li>
+              </ul>
+            </section>
+          </div>
         </div>
         <div class="menu-panel" id="tab-app">
           <ul class="chips">
