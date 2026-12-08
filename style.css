@@ -135,7 +135,8 @@ h3 { font-size: 1.2rem; }
 }
 .plan-grid { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
 .plan-icons { display: block; font-size: 1.6rem; margin-bottom: .75rem; letter-spacing: .1em; }
-.plan-grid { align-items: start; }
+.plan-grid { align-items: stretch; }
+.plan > p:last-of-type { margin-bottom: auto; }
 .plan-price { display: flex; gap: 1.75rem; margin: -.25rem 0 .35rem; }
 .plan-price div { display: flex; flex-direction: column; }
 .plan-price dt { font-family: var(--sans); font-size: .7rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
