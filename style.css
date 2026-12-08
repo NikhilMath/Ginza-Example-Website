@@ -194,6 +194,7 @@ h3 { font-size: 1.2rem; }
   background: var(--surface-2); border: 1px dashed var(--line); color: var(--muted); font-size: .88rem;
 }
 .heat { font-size: .8rem; letter-spacing: -.1em; }
+.broth .broth-sub { margin-top: .35rem; font-size: .9rem; }
 .broth-note { font-family: var(--sans, inherit); font-size: .8rem; font-weight: 400; opacity: .7; }
 
 /* MENU */
